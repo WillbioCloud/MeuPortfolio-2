@@ -1,0 +1,30 @@
+.game-dialog { width: min(1100px,96vw); max-height: 96dvh }
+.arcade { height: min(760px,92dvh); position: relative; background: #131414; overflow: hidden }
+.arcade.full { height: 100dvh }
+.arcade canvas { width: 100%; height: 100%; display: block; touch-action: none; outline: none }
+.game-overlay, .warning { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 24px; background: #111e; padding: 16px; text-align: center }
+.game-overlay h2 { font-size: clamp(38px,min(10vw,15svh),120px) }
+.ship { color: var(--orange) }
+.game-overlay p { line-height: 1.7; text-wrap: balance; max-width: 52ch; color: #cdcdcb }
+.game-overlay:has(.ship) {
+  background: radial-gradient(ellipse at center, #101112 25%, transparent 90%),
+    radial-gradient(circle, #fff5 1px, transparent 1.3px) 0 0 / 43px 43px, #111;
+}
+.game-overlay .pill { background: var(--orange); min-height: 50px; font-size: .94rem; font-weight: 600 }
+.game-overlay .pill:hover { background: var(--light) }
+.upgrades { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center }
+.hud { display: flex; gap: 12px; flex-wrap: wrap; position: absolute; left: 16px; top: 25px; max-width: calc(100% - 142px); color: var(--light); z-index: 1; pointer-events: none }
+.hud span:nth-child(2), .warning { color: var(--orange) }
+.warning { font-size: 1.4rem; font-weight: bold; pointer-events: none; background: transparent }
+.expand { position: absolute; right: 70px; top: 17px; width: 44px; z-index: 2 }
+.full .expand { right: 16px }
+.touch-control { display: none }
+@media (pointer:coarse) {
+  .desktop-control { display: none }
+  .touch-control { display: inline }
+}
+@media (max-height:500px) {
+  .game-overlay { gap: 10px; padding-top: 50px }
+  .game-overlay h2 { font-size: 38px }
+  .ship { display: none }
+}
