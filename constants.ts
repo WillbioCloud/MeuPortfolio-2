@@ -48,9 +48,9 @@ export const projects: Project[] = [
       en: 'Customers choose their pizzas, check the cart and send the complete order to the pizzeria on WhatsApp.',
     },
     tags: ['HTML', 'CSS', 'JavaScript', 'Framer Motion'],
-    image: '/images/pizza.webp',
-    size: [1585, 764],
-    small: '/images/pizza-small.webp',
+    image: '/images/Mestre-das-Pizzas-hero.webp',
+    size: [1581, 764],
+    small: '/images/Mestre-das-Pizzas-hero-small.webp',
     link: 'https://mestredaspizzas.vercel.app/',
   },
   {
